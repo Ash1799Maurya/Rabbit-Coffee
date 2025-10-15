@@ -42,9 +42,9 @@ const AboutUs = () => {
 
         <div className="md:w-1/2">
           <img
-            src="/About.jpg"
+            src="/About.png"
             alt="Rabbit's Foot Brewing"
-            className="w-full h-auto object-cover  shadow-lg"
+            className="w-full h-auto object-cover"
           />
         </div>
       </div>
