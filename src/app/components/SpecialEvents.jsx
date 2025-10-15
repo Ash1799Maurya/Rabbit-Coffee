@@ -26,7 +26,7 @@ export default function SpecialEvents() {
   ];
 
   return (
-    <section className="bg-[#e9e3d7] text-[#1a1a1a] py-20 px-6 md:px-16 relative overflow-hidden brush-paint-image-top">
+    <section className="bg-[#e9e3d7] text-[#1a1a1a] py-20 px-6 md:px-16 relative overflow-hidden brush-paint-about">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-10 items-center md:items-stretch">
         <div className="flex-1 overflow-hidden">
           <img
