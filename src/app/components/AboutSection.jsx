@@ -9,7 +9,7 @@ const openSansFont = Open_Sans({ subsets: ["latin"], weight: "400" });
 const AboutUs = () => {
   return (
     <section
-      className="py-16 px-6 md:px-20 bg-[#ECE5D7]"
+      className="py-16 px-6 md:px-20 bg-[#ECE5D7] brush-paint-about"
     >
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-10">
         <div className="md:w-1/2">

@@ -8,7 +8,7 @@ const ryeFont = Rye({ subsets: ["latin"], weight: "400", variable: "--font-rye" 
 
 export default function HeroSection() {
   return (
-    <div className={`min-h-screen flex flex-col bg-[#e0d19c] text-white ${ryeFont.className}`}>
+    <div className={`min-h-screen flex flex-col bg-[#e0d19c] text-white brush-paint-hero ${ryeFont.className}`}>
       <div
         className="relative flex-1 flex items-center justify-center bg-cover bg-center"
         style={{

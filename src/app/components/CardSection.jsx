@@ -7,7 +7,7 @@ const openSansFont = Open_Sans({ subsets: ["latin"], weight: "400" });
 
 const CardSection = () => {
   return (
-    <section className="py-12 px-4 sm:px-6" style={{ backgroundColor: "#A99867" }}>
+    <section className="py-12 px-4 pt-60 sm:px-6" style={{ backgroundColor: "#A99867" }}>
       <h2
         className={`text-2xl sm:text-3xl font-bold text-center mb-8 ${ryeFont.className}`}
         style={{ color: "#000" }}

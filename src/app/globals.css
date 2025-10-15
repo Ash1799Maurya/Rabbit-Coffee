@@ -24,3 +24,157 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Brush Paint Image Effect - Hero Section */
+.brush-paint-hero {
+  position: relative;
+}
+
+.brush-paint-hero::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background-image: url('/brush-effect.png');
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Brush Paint Image Effect - About Section */
+.brush-paint-about {
+  position: relative;
+}
+
+.brush-paint-about::after {
+  content: '';
+  position: absolute;
+  bottom: -140px;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background-image: url('/brush-effect.png');
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Brush Paint Image Effect for Top */
+.brush-paint-image-top {
+  position: relative;
+}
+
+.brush-paint-image-top::before {
+  content: '';
+  position: absolute;
+  top:0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background-image: url('/brush-effect.png');
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 1;
+  transform: rotate(180deg);
+}
+
+/* Alternative brush effect with multiple layers */
+.brush-paint-layered {
+  position: relative;
+}
+
+.brush-paint-layered::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: #A99867;
+  clip-path: polygon(
+    0% 100%,
+    2% 95%,
+    5% 90%,
+    8% 85%,
+    12% 80%,
+    15% 75%,
+    18% 70%,
+    22% 65%,
+    25% 60%,
+    28% 55%,
+    32% 50%,
+    35% 45%,
+    38% 40%,
+    42% 35%,
+    45% 30%,
+    48% 25%,
+    52% 20%,
+    55% 15%,
+    58% 10%,
+    62% 5%,
+    65% 0%,
+    68% 5%,
+    72% 10%,
+    75% 15%,
+    78% 20%,
+    82% 25%,
+    85% 30%,
+    88% 35%,
+    92% 40%,
+    95% 45%,
+    98% 50%,
+    100% 55%,
+    100% 100%
+  );
+  z-index: 1;
+}
+
+.brush-paint-layered::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #A99867;
+  clip-path: polygon(
+    0% 100%,
+    3% 90%,
+    7% 80%,
+    11% 70%,
+    15% 60%,
+    19% 50%,
+    23% 40%,
+    27% 30%,
+    31% 20%,
+    35% 10%,
+    39% 0%,
+    43% 10%,
+    47% 20%,
+    51% 30%,
+    55% 40%,
+    59% 50%,
+    63% 60%,
+    67% 70%,
+    71% 80%,
+    75% 90%,
+    79% 100%,
+    83% 90%,
+    87% 80%,
+    91% 70%,
+    95% 60%,
+    99% 50%,
+    100% 40%,
+    100% 100%
+  );
+  opacity: 0.7;
+  z-index: 2;
+}
